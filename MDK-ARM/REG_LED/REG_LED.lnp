@@ -1,0 +1,28 @@
+--cpu=Cortex-M4.fp.sp
+"reg_led\startup_stm32f411xe.o"
+"reg_led\main.o"
+"reg_led\gpio.o"
+"reg_led\stm32f4xx_it.o"
+"reg_led\stm32f4xx_hal_msp.o"
+"reg_led\ryan_led.o"
+"reg_led\ryan_tim.o"
+"reg_led\stm32f4xx_hal_tim.o"
+"reg_led\stm32f4xx_hal_tim_ex.o"
+"reg_led\stm32f4xx_hal_rcc.o"
+"reg_led\stm32f4xx_hal_rcc_ex.o"
+"reg_led\stm32f4xx_hal_flash.o"
+"reg_led\stm32f4xx_hal_flash_ex.o"
+"reg_led\stm32f4xx_hal_flash_ramfunc.o"
+"reg_led\stm32f4xx_hal_gpio.o"
+"reg_led\stm32f4xx_hal_dma_ex.o"
+"reg_led\stm32f4xx_hal_dma.o"
+"reg_led\stm32f4xx_hal_pwr.o"
+"reg_led\stm32f4xx_hal_pwr_ex.o"
+"reg_led\stm32f4xx_hal_cortex.o"
+"reg_led\stm32f4xx_hal.o"
+"reg_led\stm32f4xx_hal_exti.o"
+"reg_led\system_stm32f4xx.o"
+--strict --scatter "REG_LED\REG_LED.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "REG_LED.map" -o REG_LED\REG_LED.axf

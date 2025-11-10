@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "main.h": "c",
+        "gpio.h": "c",
+        "ryan_led.h": "c",
+        "st_sys.h": "c",
+        "ryan_tim.h": "c",
+        "stm32f4xx.h": "c"
+    }
+}
